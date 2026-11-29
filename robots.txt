@@ -1,0 +1,5 @@
+# Search engines and AI assistants are welcome on every page.
+User-agent: *
+Allow: /
+
+Sitemap: https://empasa.io/sitemap.xml

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <meta
+    name="description"
+    content="An AI agent for group finance teams: it reads each subsidiary's trial balance or reporting pack, maps it to the group chart of accounts, checks that it balances and prepares the import file for the consolidation system. A person approves every result."
+  />
+  <title>Subsidiary reporting packs, read and mapped for consolidation | Empasa Technology</title>
+  <link rel="canonical" href="https://empasa.io/solutions/group-reporting-packs/" />
+  <link rel="icon" type="image/svg+xml" href="../../images/logo_empasa.svg" />
+  <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI agent for subsidiary reporting packs",
+    "serviceType": "Financial consolidation data preparation",
+    "url": "https://empasa.io/solutions/group-reporting-packs/",
+    "description": "An AI agent built for a group finance team. It reads the trial balance or reporting pack each subsidiary sends (PDF, Excel or CSV), maps every line to the group chart of accounts, checks that the pack balances, and prepares the import file for the consolidation system. A person approves the result before anything is loaded.",
+    "audience": {
+      "@type": "BusinessAudience",
+      "name": "Group finance teams, group controllers and heads of consolidation"
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "Empasa Technology",
+      "url": "https://empasa.io/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does the agent do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It reads the trial balance or reporting pack each subsidiary sends, maps every line to your group chart of accounts, checks that the pack balances, and prepares the import file for your consolidation system. A person on your team approves the result before anything is loaded."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who is it for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Group finance teams that consolidate several subsidiaries, receive their numbers in different layouts, charts of accounts or languages, and today retype or copy them by hand."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which file formats does it read?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PDF, Excel and CSV, in the layout each subsidiary already uses. Subsidiaries do not have to change anything."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it replace our consolidation system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It prepares the data that goes into it. Your consolidation system, your chart of accounts and your approval steps stay as they are."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens when the agent is not sure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It stops and asks. A line with no mapping rule, a pack that does not balance, or an account it has not seen before is shown to a person with the source line next to it. The answer becomes a rule for the next period."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is our data kept?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each customer's data stays inside its own boundary. Credentials are encrypted, data is stored in the European Union, prompts are not used to train models, and every action leaves an audit record."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do we start, and what does it cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Send us one pack, with names removed if you prefer. We send back the mapped result and the questions it raised, then quote a fixed price for building it for all your subsidiaries. There is no trial and no account to create."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="../../index.html" aria-label="Empasa Technology home">
+        <img src="../../images/logo_empasa.svg" alt="" />
+        <span>Empasa Technology</span>
+      </a>
+      <div class="nav-links">
+        <a href="#sample">Sample</a>
+        <a href="#how">How it works</a>
+        <a href="#start">How to start</a>
+        <a href="#faq">Questions</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">For group finance teams</p>
+        <h1>Stop retyping subsidiary trial balances.</h1>
+        <p class="lead">
+          Every subsidiary sends its numbers in its own layout, chart of accounts and language. We build your team an
+          AI agent that reads each pack, maps it to your group chart, checks that it balances and shows every figure
+          next to the line it came from. Your controller approves. The import file for your consolidation system
+          comes out the other end.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#sample" data-ph-capture-attribute-cta="packs_hero_sample">See a sample pack</a>
+          <a class="button secondary" href="#contact" data-ph-capture-attribute-cta="packs_hero_send">Send us one of yours</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sample" class="section">
+      <div class="container">
+        <p class="eyebrow">Sample</p>
+        <h2>One pack, before and after</h2>
+        <p class="demo-intro">
+          First, a trial balance the way a German subsidiary sends it. Then, what your team receives. Select a
+          result line to see where it came from.
+        </p>
+
+        <div class="pack-demo">
+          <div class="doc" aria-label="Source document sent by the subsidiary">
+            <p class="panel-label">What the subsidiary sent</p>
+            <div class="doc-page">
+              <p class="doc-title">Example Subsidiary GmbH</p>
+              <p class="doc-sub">Summen- und Saldenliste &middot; 31.10.2026 &middot; EUR &middot; Seite 1</p>
+              <ol class="doc-lines">
+                <li id="src-1"><span>0400</span><span>Maschinen</span><span>212.500,00 S</span></li>
+                <li id="src-2"><span>0800</span><span>Gezeichnetes Kapital</span><span>250.000,00 H</span></li>
+                <li id="src-3"><span>0860</span><span>Gewinnvortrag</span><span>104.200,00 H</span></li>
+                <li id="src-4"><span>1000</span><span>Kasse</span><span>1.240,00 S</span></li>
+                <li id="src-5"><span>1200</span><span>Bank</span><span>184.310,55 S</span></li>
+                <li id="src-6"><span>1400</span><span>Forderungen L+L</span><span>96.420,10 S</span></li>
+                <li id="src-7"><span>1410</span><span>Ford. verb. Unternehmen</span><span>38.000,00 S</span></li>
+                <li id="src-8"><span>1600</span><span>Verbindlichkeiten L+L</span><span>71.880,40 H</span></li>
+                <li id="src-9"><span>1700</span><span>Sonst. Verbindlichkeiten</span><span>12.415,25 H</span></li>
+                <li id="src-10"><span>4100</span><span>L&ouml;hne und Geh&auml;lter</span><span>263.900,00 S</span></li>
+                <li id="src-11"><span>4980</span><span>Sonst. betr. Aufwendungen</span><span>140.885,00 S</span></li>
+                <li id="src-12"><span>8400</span><span>Umsatzerl&ouml;se</span><span>498.760,00 H</span></li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="out" aria-label="Result prepared for the group finance team">
+            <p class="panel-label">What your team gets</p>
+            <ul class="out-lines">
+              <li><button type="button" class="out-row" data-line="1" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G1500 Property, plant and equipment</span><span class="out-amt">212,500.00 Dr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 1 &middot; 0400 Maschinen</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="2" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G3000 Share capital</span><span class="out-amt">250,000.00 Cr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 2 &middot; 0800 Gezeichnetes Kapital</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="3" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G3100 Retained earnings</span><span class="out-amt">104,200.00 Cr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 3 &middot; 0860 Gewinnvortrag</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="4" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G1010 Cash and cash equivalents</span><span class="out-amt">1,240.00 Dr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 4 &middot; 1000 Kasse</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="5" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G1010 Cash and cash equivalents</span><span class="out-amt">184,310.55 Dr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 5 &middot; 1200 Bank</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="6" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G1200 Trade receivables</span><span class="out-amt">96,420.10 Dr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 6 &middot; 1400 Forderungen L+L</span>
+              </button></li>
+              <li><button type="button" class="out-row needs" data-line="7" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G1250 Intercompany receivables</span><span class="out-amt">38,000.00 Dr</span>
+                <span class="out-src"><span class="pill ask">Needs a decision</span> line 7 &middot; which group company owes this? The pack does not say.</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="8" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G2100 Trade payables</span><span class="out-amt">71,880.40 Cr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 8 &middot; 1600 Verbindlichkeiten L+L</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="9" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G2190 Other payables</span><span class="out-amt">12,415.25 Cr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 9 &middot; 1700 Sonst. Verbindlichkeiten</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="10" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G5100 Personnel expenses</span><span class="out-amt">263,900.00 Dr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 10 &middot; 4100 L&ouml;hne und Geh&auml;lter</span>
+              </button></li>
+              <li><button type="button" class="out-row needs" data-line="11" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">No group account yet</span><span class="out-amt">140,885.00 Dr</span>
+                <span class="out-src"><span class="pill ask">Needs a decision</span> line 11 &middot; account 4980 is new this period and has no mapping rule.</span>
+              </button></li>
+              <li><button type="button" class="out-row" data-line="12" data-ph-capture-attribute-cta="packs_sample_line">
+                <span class="out-name">G4000 Revenue</span><span class="out-amt">498,760.00 Cr</span>
+                <span class="out-src"><span class="pill ok">Mapped</span> line 12 &middot; 8400 Umsatzerl&ouml;se</span>
+              </button></li>
+            </ul>
+            <ul class="checks">
+              <li><strong>Balances:</strong> debits 937,255.65 = credits 937,255.65.</li>
+              <li><strong>10 of 12 lines</strong> mapped by rules your team already approved.</li>
+              <li><strong>2 lines wait for a person.</strong> Nothing is loaded until they are answered.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="demo-note">
+          This is an illustration with a made-up subsidiary, not a live extraction. To see it on real numbers,
+          <a href="#contact" data-ph-capture-attribute-cta="packs_sample_send">send us one of your packs</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="how" class="section muted">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2>Read, prove, approve</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>1. It reads the pack as sent</h3>
+            <p>
+              PDF, Excel or CSV, in the subsidiary&rsquo;s own layout, account numbers and language. Nobody in the
+              subsidiary has to fill in a new template.
+            </p>
+          </article>
+          <article class="card">
+            <h3>2. It maps and proves</h3>
+            <p>
+              Each line goes to your group account through rules your team approved. The agent checks that debits
+              equal credits, and stops on any line it has no rule for.
+            </p>
+          </article>
+          <article class="card">
+            <h3>3. A person approves</h3>
+            <p>
+              Your controller sees every figure beside its source line and answers the open questions. Only then is
+              the import file written, with a record of who approved what.
+            </p>
+          </article>
+        </div>
+        <p class="section-note">
+          Each answer your team gives becomes a rule, so the same question is not asked again next period.
+        </p>
+      </div>
+    </section>
+
+    <section id="start" class="section">
+      <div class="container narrow">
+        <p class="eyebrow">How to start</p>
+        <h2>No trial. No account. One pack.</h2>
+        <ol class="steps">
+          <li>
+            <strong>Send us one pack.</strong> Pick the subsidiary that costs your team the most time. Remove the
+            names if you prefer.
+          </li>
+          <li>
+            <strong>We send back the result.</strong> The mapped lines, the checks, and the questions the agent
+            raised, so you can judge it on your own numbers.
+          </li>
+          <li>
+            <strong>You get a fixed price.</strong> One price for building it for all your subsidiaries and your
+            consolidation system. You decide then.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="why" class="section muted">
+      <div class="container narrow">
+        <p class="eyebrow">Why us</p>
+        <h2>We come from consolidation software</h2>
+        <p>
+          Our engineering background comes from enterprise financial software: development management of IBM Cognos
+          Controller, the consolidation product finance teams use to close their books. We know what a group close
+          needs from the data before it is loaded.
+        </p>
+        <p>
+          We also build AI systems that have to answer for their results. The AI investigates and proposes, a person
+          approves, and every change is recorded with the value it replaced. We wrote about why in
+          <a href="../../blog/applied-is-not-proof.html">&ldquo;Applied&rdquo; is not proof</a>.
+        </p>
+        <p>
+          Each customer&rsquo;s data stays inside its own boundary. Credentials are encrypted, data is stored in the
+          European Union, prompts are not used to train models, and every action leaves an audit record.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <p class="eyebrow">Questions</p>
+        <h2>Short answers</h2>
+        <dl class="faq">
+          <dt>What does the agent do?</dt>
+          <dd>
+            It reads the trial balance or reporting pack each subsidiary sends, maps every line to your group chart
+            of accounts, checks that the pack balances, and prepares the import file for your consolidation system.
+            A person on your team approves the result before anything is loaded.
+          </dd>
+          <dt>Who is it for?</dt>
+          <dd>
+            Group finance teams that consolidate several subsidiaries, receive their numbers in different layouts,
+            charts of accounts or languages, and today retype or copy them by hand.
+          </dd>
+          <dt>Which file formats does it read?</dt>
+          <dd>
+            PDF, Excel and CSV, in the layout each subsidiary already uses. Subsidiaries do not have to change
+            anything.
+          </dd>
+          <dt>Does it replace our consolidation system?</dt>
+          <dd>
+            No. It prepares the data that goes into it. Your consolidation system, your chart of accounts and your
+            approval steps stay as they are.
+          </dd>
+          <dt>What happens when the agent is not sure?</dt>
+          <dd>
+            It stops and asks. A line with no mapping rule, a pack that does not balance, or an account it has not
+            seen before is shown to a person with the source line next to it. The answer becomes a rule for the
+            next period.
+          </dd>
+          <dt>Where is our data kept?</dt>
+          <dd>
+            Each customer&rsquo;s data stays inside its own boundary. Credentials are encrypted, data is stored in the
+            European Union, prompts are not used to train models, and every action leaves an audit record.
+          </dd>
+          <dt>How do we start, and what does it cost?</dt>
+          <dd>
+            Send us one pack, with names removed if you prefer. We send back the mapped result and the questions it
+            raised, then quote a fixed price for building it for all your subsidiaries. There is no trial and no
+            account to create.
+          </dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Send us one pack</h2>
+          <p>
+            Tell us how many subsidiaries you consolidate and which system you load them into. We answer by email,
+            usually within one working day, and you send the pack in your reply.
+          </p>
+        </div>
+        <form class="contact-card contact-form" id="contact-form" novalidate>
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" />
+          <label for="cf-email">Work email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="180" />
+          <label for="cf-company">Company <em>(optional)</em></label>
+          <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="160" />
+          <label for="cf-message">Your subsidiaries and consolidation system</label>
+          <textarea id="cf-message" name="message" rows="5" required minlength="20" maxlength="3000"></textarea>
+          <div class="cf-trap" aria-hidden="true">
+            <label for="cf-website">Leave this field empty</label>
+            <input id="cf-website" name="website_confirm" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <button class="button primary" type="submit" data-ph-capture-attribute-cta="packs_form_submit">Send message</button>
+          <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../contact-form.js"></script>
+  <script>
+    (function () {
+      var rows = document.querySelectorAll('.out-row');
+      function show(row) {
+        var hit = document.querySelector('.doc-lines .is-hit');
+        if (hit) hit.classList.remove('is-hit');
+        var on = document.querySelector('.out-row.is-on');
+        if (on) on.classList.remove('is-on');
+        var line = document.getElementById('src-' + row.getAttribute('data-line'));
+        if (line) line.classList.add('is-hit');
+        row.classList.add('is-on');
+      }
+      Array.prototype.forEach.call(rows, function (row) {
+        row.addEventListener('click', function () { show(row); });
+        row.addEventListener('mouseenter', function () { show(row); });
+        row.addEventListener('focus', function () { show(row); });
+      });
+    })();
+  </script>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Empasa Technology. All rights reserved.</p>
+  </footer>
+</body>
+</html>

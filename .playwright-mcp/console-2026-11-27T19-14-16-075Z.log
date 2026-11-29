@@ -1,0 +1,2 @@
+[ 2099937ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://www.reddit.com/search/?q=paid%20but%20no%20access%20stripe&t=year&captcha=1:1
+[ 2135937ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://www.reddit.com/search/?solution=4e0e1ee0a57bdf454e0e1ee0a57bdf45&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331016b054ef71bf16e11abdaff2c232166&jsc_orig_r=&q=paid+but+no+access+stripe&t=year:1
