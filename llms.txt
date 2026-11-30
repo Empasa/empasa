@@ -1,8 +1,15 @@
 # Empasa Technology
 
-> Independent software company. We engineer AI systems that answer for their results: the AI investigates and proposes, a person approves, and every action is recorded. We build them for marketplaces, payments and finance. Background: enterprise financial software (development management of IBM Cognos Controller), payments, and more than 100 marketplaces built for clients.
+> Independent software company. We build custom software for accounting and finance workflows, payments and subscriptions, mobile apps and marketplaces. AI does the reading and the routine work, a person approves every change, and every action is recorded. Background: enterprise financial software (development management of IBM Cognos Controller), payments, and more than 100 marketplaces built for clients.
 
 Contact: the form at https://empasa.io/#contact. We answer by email, usually within one working day.
+
+## What we build
+
+- Accounting and finance workflows: invoices, statements and trial balances read into the books, with the source document shown next to every figure, a person approving each posting, and a connection to the accounting system the business already uses.
+- Payments and subscriptions: subscriptions, split payments, payouts and sales tax on Stripe and other payment gateways, with ledgers that match every transaction to what the provider charged, refunded and paid out. Also support agents that trace a customer's payment through the records and propose the correction.
+- Mobile apps: iOS and Android apps for a business or product that already exists, from the first screen to release in the App Store and Google Play.
+- Marketplaces: two-sided platforms with listings, bookings, seller onboarding and payouts. More than 100 built for clients, and two of our own founded and funded (Feexers raised EUR 500,000; EpicVisits opened a round on SeedBlink).
 
 ## Products
 
@@ -10,5 +17,5 @@ Contact: the form at https://empasa.io/#contact. We answer by email, usually wit
 
 ## Writing
 
-- [Blog](https://empasa.io/blog/): notes on engineering AI systems that answer for their results.
+- [Blog](https://empasa.io/blog/): real cases from building software that answers for its results.
 - ["Applied" is not proof](https://empasa.io/blog/applied-is-not-proof.html): why every automated change needs a receipt someone reads.
