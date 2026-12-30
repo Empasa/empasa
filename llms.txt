@@ -1,6 +1,6 @@
 # Empasa Technology
 
-> Independent software company. We build custom software for accounting and finance workflows, payments and subscriptions, mobile apps and marketplaces. AI does the reading and the routine work, a person approves every change, and every action is recorded. Background: enterprise financial software (development management of IBM Cognos Controller), payments, and more than 100 marketplaces built for clients.
+> Independent software company founded and led by Emanuel Pasat, who ran the development of IBM Cognos Controller. We build custom software for accounting and finance workflows, payments and subscriptions, mobile apps and marketplaces. AI does the reading and the routine work, a person approves every change, and every action is recorded. More than 100 marketplaces built for clients.
 
 Contact: the form at https://empasa.io/#contact. We answer by email, usually within one working day.
 
@@ -13,9 +13,12 @@ Contact: the form at https://empasa.io/#contact. We answer by email, usually wit
 
 ## Products
 
-- [Empavision](https://empavision.com): investigates support cases for marketplace operators. It follows the records in the marketplace and in Stripe, shows the evidence and proposes the correction. Nothing changes until the operator approves it.
+- [Empavision](https://empavision.com): for software companies that bill through Stripe. When a customer paid but can't get in, it compares Stripe with the app's own records, shows the evidence and proposes the correction. Nothing changes until you approve it.
 
 ## Writing
 
 - [Blog](https://empasa.io/blog/): real cases from building software that answers for its results.
 - ["Applied" is not proof](https://empasa.io/blog/applied-is-not-proof.html): why every automated change needs a receipt someone reads.
+- [The AI said "all 15" and listed five](https://empasa.io/blog/lists-of-people-are-computed.html): why lists that people act on must be computed, not written by the model.
+- [The booking that vanished was in a second account](https://empasa.io/blog/the-booking-that-vanished.html): how to recognise a second account when a customer's history seems deleted.
+- [AI writes the code. What keeps it right six months later?](https://empasa.io/blog/ai-writes-the-code-who-keeps-it-right.html): the three layers that stop a codebase from drifting, and five questions to ask any team that builds for you.

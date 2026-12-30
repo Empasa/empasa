@@ -45,6 +45,7 @@
           if (!response.ok) throw new Error(body.error || 'Your message could not be sent. Please try again.');
           form.reset();
           requestId = null;
+          if (window.posthog) window.posthog.capture('contact_submitted');
           say('Thank you. Your message was sent; we will answer by email.', 'ok');
         });
       })

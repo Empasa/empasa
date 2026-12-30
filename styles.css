@@ -146,6 +146,15 @@ h3 {
   font-size: 1.12rem;
 }
 
+.lead-founder {
+  max-width: 680px;
+  margin-bottom: 30px;
+}
+
+.lead:has(+ .lead-founder) {
+  margin-bottom: 16px;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
@@ -619,7 +628,11 @@ dd {
   cursor: pointer;
 }
 
-.out-row:hover,
+div.out-row {
+  cursor: default;
+}
+
+button.out-row:hover,
 .out-row:focus-visible,
 .out-row.is-on {
   background: var(--surface);
